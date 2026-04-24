@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "CompetitionPOC",
+    "slug": "competition-poc",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "assetBundlePatterns": [
+      "**/*"
+    ]
+  }
+}

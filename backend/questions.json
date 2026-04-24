@@ -1,0 +1,552 @@
+[
+  {
+    "id": 1,
+    "text": "What is the capital of France?",
+    "options": {
+      "A": "100",
+      "B": "Alexander Fleming",
+      "C": "Paris",
+      "D": "Brazil"
+    },
+    "correctOption": "C"
+  },
+  {
+    "id": 2,
+    "text": "Which planet is known as the Red Planet?",
+    "options": {
+      "A": "Portuguese",
+      "B": "Atlantic Ocean",
+      "C": "Mars",
+      "D": "Japan"
+    },
+    "correctOption": "C"
+  },
+  {
+    "id": 3,
+    "text": "Who wrote the play Romeo and Juliet?",
+    "options": {
+      "A": "Neil Armstrong",
+      "B": "Camel",
+      "C": "7",
+      "D": "William Shakespeare"
+    },
+    "correctOption": "D"
+  },
+  {
+    "id": 4,
+    "text": "What is the largest ocean on Earth?",
+    "options": {
+      "A": "Mount Everest",
+      "B": "Pacific Ocean",
+      "C": "Yen",
+      "D": "Nitrogen"
+    },
+    "correctOption": "B"
+  },
+  {
+    "id": 5,
+    "text": "What gas do plants absorb from the atmosphere?",
+    "options": {
+      "A": "William Shakespeare",
+      "B": "Alexander Fleming",
+      "C": "Carbon dioxide",
+      "D": "Leonardo da Vinci"
+    },
+    "correctOption": "C"
+  },
+  {
+    "id": 6,
+    "text": "Who painted the Mona Lisa?",
+    "options": {
+      "A": "7",
+      "B": "Leonardo da Vinci",
+      "C": "Mount Everest",
+      "D": "Camel"
+    },
+    "correctOption": "B"
+  },
+  {
+    "id": 7,
+    "text": "What is the smallest prime number?",
+    "options": {
+      "A": "Tennis",
+      "B": "2",
+      "C": "Yen",
+      "D": "7"
+    },
+    "correctOption": "B"
+  },
+  {
+    "id": 8,
+    "text": "In computing, what does CPU stand for?",
+    "options": {
+      "A": "Photosynthesis",
+      "B": "0",
+      "C": "100",
+      "D": "Central Processing Unit"
+    },
+    "correctOption": "D"
+  },
+  {
+    "id": 9,
+    "text": "Which language has the most native speakers?",
+    "options": {
+      "A": "Brazil",
+      "B": "Neil Armstrong",
+      "C": "Mandarin Chinese",
+      "D": "0"
+    },
+    "correctOption": "C"
+  },
+  {
+    "id": 10,
+    "text": "What is the boiling point of water in Celsius?",
+    "options": {
+      "A": "Charles Babbage",
+      "B": "Alexander Fleming",
+      "C": "100",
+      "D": "Piano"
+    },
+    "correctOption": "C"
+  },
+  {
+    "id": 11,
+    "text": "Which country gifted the Statue of Liberty to the USA?",
+    "options": {
+      "A": "Canada",
+      "B": "7",
+      "C": "France",
+      "D": "206"
+    },
+    "correctOption": "C"
+  },
+  {
+    "id": 12,
+    "text": "Who developed the theory of relativity?",
+    "options": {
+      "A": "Paris",
+      "B": "Albert Einstein",
+      "C": "Camel",
+      "D": "Liver"
+    },
+    "correctOption": "B"
+  },
+  {
+    "id": 13,
+    "text": "Which metal is liquid at room temperature?",
+    "options": {
+      "A": "Albert Einstein",
+      "B": "Mercury",
+      "C": "9",
+      "D": "Saturn"
+    },
+    "correctOption": "B"
+  },
+  {
+    "id": 14,
+    "text": "What is the largest mammal in the world?",
+    "options": {
+      "A": "Blue whale",
+      "B": "Photosynthesis",
+      "C": "Central Processing Unit",
+      "D": "Nile"
+    },
+    "correctOption": "A"
+  },
+  {
+    "id": 15,
+    "text": "What is the chemical symbol for gold?",
+    "options": {
+      "A": "Milky Way",
+      "B": "Au",
+      "C": "0",
+      "D": "Tennis"
+    },
+    "correctOption": "B"
+  },
+  {
+    "id": 16,
+    "text": "Which continent is the Sahara Desert located on?",
+    "options": {
+      "A": "Alexander Fleming",
+      "B": "Africa",
+      "C": "Diamond",
+      "D": "Nile"
+    },
+    "correctOption": "B"
+  },
+  {
+    "id": 17,
+    "text": "Who was the first person to walk on the Moon?",
+    "options": {
+      "A": "Diamond",
+      "B": "Tennis",
+      "C": "Isaac Newton",
+      "D": "Neil Armstrong"
+    },
+    "correctOption": "D"
+  },
+  {
+    "id": 18,
+    "text": "What is the hardest natural substance?",
+    "options": {
+      "A": "Diamond",
+      "B": "Africa",
+      "C": "Charles Babbage",
+      "D": "Nitrogen"
+    },
+    "correctOption": "A"
+  },
+  {
+    "id": 19,
+    "text": "Which organ pumps blood through the human body?",
+    "options": {
+      "A": "Isaac Newton",
+      "B": "206",
+      "C": "Piano",
+      "D": "Heart"
+    },
+    "correctOption": "D"
+  },
+  {
+    "id": 20,
+    "text": "What is the tallest mountain in the world?",
+    "options": {
+      "A": "Mount Everest",
+      "B": "0",
+      "C": "Central Processing Unit",
+      "D": "Milky Way"
+    },
+    "correctOption": "A"
+  },
+  {
+    "id": 21,
+    "text": "How many continents are there?",
+    "options": {
+      "A": "Milky Way",
+      "B": "Brazil",
+      "C": "George Orwell",
+      "D": "7"
+    },
+    "correctOption": "D"
+  },
+  {
+    "id": 22,
+    "text": "Which country hosted the 2016 Summer Olympics?",
+    "options": {
+      "A": "Central Processing Unit",
+      "B": "Mars",
+      "C": "Brazil",
+      "D": "Au"
+    },
+    "correctOption": "C"
+  },
+  {
+    "id": 23,
+    "text": "What is H2O commonly known as?",
+    "options": {
+      "A": "7",
+      "B": "Water",
+      "C": "Vincent van Gogh",
+      "D": "Brazil"
+    },
+    "correctOption": "B"
+  },
+  {
+    "id": 24,
+    "text": "Who wrote the novel 1984?",
+    "options": {
+      "A": "Alexander Fleming",
+      "B": "Nile",
+      "C": "Atlantic Ocean",
+      "D": "George Orwell"
+    },
+    "correctOption": "D"
+  },
+  {
+    "id": 25,
+    "text": "What is the currency of Japan?",
+    "options": {
+      "A": "Mercury",
+      "B": "Mercury",
+      "C": "Yen",
+      "D": "Egypt"
+    },
+    "correctOption": "C"
+  },
+  {
+    "id": 26,
+    "text": "What is the largest internal organ in the human body?",
+    "options": {
+      "A": "Nile",
+      "B": "Liver",
+      "C": "206",
+      "D": "Mandarin Chinese"
+    },
+    "correctOption": "B"
+  },
+  {
+    "id": 27,
+    "text": "Which element has the chemical symbol O?",
+    "options": {
+      "A": "Mercury",
+      "B": "Heart",
+      "C": "Yen",
+      "D": "Oxygen"
+    },
+    "correctOption": "D"
+  },
+  {
+    "id": 28,
+    "text": "What is the primary language spoken in Brazil?",
+    "options": {
+      "A": "2",
+      "B": "7",
+      "C": "Portuguese",
+      "D": "Carbon dioxide"
+    },
+    "correctOption": "C"
+  },
+  {
+    "id": 29,
+    "text": "Which galaxy do we live in?",
+    "options": {
+      "A": "Isaac Newton",
+      "B": "7",
+      "C": "2",
+      "D": "Milky Way"
+    },
+    "correctOption": "D"
+  },
+  {
+    "id": 30,
+    "text": "What is the process by which plants make food?",
+    "options": {
+      "A": "Tennis",
+      "B": "Neil Armstrong",
+      "C": "Photosynthesis",
+      "D": "Mandarin Chinese"
+    },
+    "correctOption": "C"
+  },
+  {
+    "id": 31,
+    "text": "Who is known as the Father of Computers?",
+    "options": {
+      "A": "Mars",
+      "B": "Portuguese",
+      "C": "2",
+      "D": "Charles Babbage"
+    },
+    "correctOption": "D"
+  },
+  {
+    "id": 32,
+    "text": "Which planet has the most moons?",
+    "options": {
+      "A": "Milky Way",
+      "B": "Alexander Fleming",
+      "C": "Egypt",
+      "D": "Saturn"
+    },
+    "correctOption": "D"
+  },
+  {
+    "id": 33,
+    "text": "What is the longest river in the world?",
+    "options": {
+      "A": "Nile",
+      "B": "Heart",
+      "C": "Paris",
+      "D": "Isaac Newton"
+    },
+    "correctOption": "A"
+  },
+  {
+    "id": 34,
+    "text": "In which sport is the term love used?",
+    "options": {
+      "A": "Tennis",
+      "B": "Camel",
+      "C": "Nitrogen",
+      "D": "Saturn"
+    },
+    "correctOption": "A"
+  },
+  {
+    "id": 35,
+    "text": "Which country has the maple leaf on its flag?",
+    "options": {
+      "A": "Brazil",
+      "B": "Nile",
+      "C": "Canada",
+      "D": "Saturn"
+    },
+    "correctOption": "C"
+  },
+  {
+    "id": 36,
+    "text": "What is the square root of 81?",
+    "options": {
+      "A": "France",
+      "B": "9",
+      "C": "African elephant",
+      "D": "Pacific Ocean"
+    },
+    "correctOption": "B"
+  },
+  {
+    "id": 37,
+    "text": "Who discovered penicillin?",
+    "options": {
+      "A": "Pacific Ocean",
+      "B": "Leonardo da Vinci",
+      "C": "Alexander Fleming",
+      "D": "206"
+    },
+    "correctOption": "C"
+  },
+  {
+    "id": 38,
+    "text": "Which animal is known as the Ship of the Desert?",
+    "options": {
+      "A": "Camel",
+      "B": "Milky Way",
+      "C": "Oxygen",
+      "D": "Carbon dioxide"
+    },
+    "correctOption": "A"
+  },
+  {
+    "id": 39,
+    "text": "What is the chemical symbol for sodium?",
+    "options": {
+      "A": "Japan",
+      "B": "Carbon dioxide",
+      "C": "George Orwell",
+      "D": "Na"
+    },
+    "correctOption": "D"
+  },
+  {
+    "id": 40,
+    "text": "Which instrument has keys, pedals, and strings?",
+    "options": {
+      "A": "Leonardo da Vinci",
+      "B": "Piano",
+      "C": "Paris",
+      "D": "2"
+    },
+    "correctOption": "B"
+  },
+  {
+    "id": 41,
+    "text": "Which country is known as the Land of the Rising Sun?",
+    "options": {
+      "A": "Portuguese",
+      "B": "Heart",
+      "C": "Japan",
+      "D": "Diamond"
+    },
+    "correctOption": "C"
+  },
+  {
+    "id": 42,
+    "text": "How many bones are in the adult human body?",
+    "options": {
+      "A": "Alexander Fleming",
+      "B": "Brazil",
+      "C": "Yen",
+      "D": "206"
+    },
+    "correctOption": "D"
+  },
+  {
+    "id": 43,
+    "text": "What is the main gas found in the air we breathe?",
+    "options": {
+      "A": "Isaac Newton",
+      "B": "Atlantic Ocean",
+      "C": "Mercury",
+      "D": "Nitrogen"
+    },
+    "correctOption": "D"
+  },
+  {
+    "id": 44,
+    "text": "Who painted The Starry Night?",
+    "options": {
+      "A": "Vincent van Gogh",
+      "B": "Liver",
+      "C": "Isaac Newton",
+      "D": "Canada"
+    },
+    "correctOption": "A"
+  },
+  {
+    "id": 45,
+    "text": "Which ocean is the Bermuda Triangle in?",
+    "options": {
+      "A": "Atlantic Ocean",
+      "B": "Africa",
+      "C": "Tennis",
+      "D": "Pacific Ocean"
+    },
+    "correctOption": "A"
+  },
+  {
+    "id": 46,
+    "text": "In which country would you find the pyramids of Giza?",
+    "options": {
+      "A": "Vincent van Gogh",
+      "B": "100",
+      "C": "Egypt",
+      "D": "Carbon dioxide"
+    },
+    "correctOption": "C"
+  },
+  {
+    "id": 47,
+    "text": "What is the freezing point of water in Celsius?",
+    "options": {
+      "A": "2",
+      "B": "George Orwell",
+      "C": "Canada",
+      "D": "0"
+    },
+    "correctOption": "D"
+  },
+  {
+    "id": 48,
+    "text": "Which planet is closest to the Sun?",
+    "options": {
+      "A": "Nile",
+      "B": "100",
+      "C": "Piano",
+      "D": "Mercury"
+    },
+    "correctOption": "D"
+  },
+  {
+    "id": 49,
+    "text": "What is the largest land animal?",
+    "options": {
+      "A": "2",
+      "B": "African elephant",
+      "C": "France",
+      "D": "Mercury"
+    },
+    "correctOption": "B"
+  },
+  {
+    "id": 50,
+    "text": "Which scientist proposed the laws of motion and gravity?",
+    "options": {
+      "A": "Diamond",
+      "B": "Isaac Newton",
+      "C": "Tennis",
+      "D": "7"
+    },
+    "correctOption": "B"
+  }
+]
